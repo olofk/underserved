@@ -22,7 +22,7 @@ mkdir workspace && cd workspace
 
 Register underserved as a library in the workspace
 ~~~
-fusesoc library add underserved /path/to/prince
+fusesoc library add underserved /path/to/underserved
 ~~~
 ...if repo is available locally or...
 ...to get the upstream repo
