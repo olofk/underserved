@@ -1,6 +1,8 @@
 CAPI=2:
 
-name : ::underserved:0
+name : award-winning:soc:underserved:0.1.0
+description : SERV-based RISC-V SoC for Tiny Tapeout
+license: Apache-2.0
 
 filesets:
   rtl:
